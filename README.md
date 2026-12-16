@@ -15,8 +15,8 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [DoneDeal Ad API](#donedeal-ad-api) | `/v2/donedeal/ad` | 1 | Read one DoneDeal ad, including its price, location, date, description, images, and seller. |
-| [DoneDeal Search API](#donedeal-search-api) | `/v2/donedeal/search` | 1 | List DoneDeal classifieds for a keyword or a search URL, with price, location, and the date the page publishes. |
+| [DoneDeal Ad API](#donedeal-ad-api) | `/v2/donedeal/ad` | 100 | Read one DoneDeal ad, including its price, location, date, description, images, and seller. |
+| [DoneDeal Search API](#donedeal-search-api) | `/v2/donedeal/search` | 100 | List DoneDeal classifieds for a keyword or a search URL, with price, location, and the date the page publishes. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one DoneDeal ad, including its price, location, date, description, images, and seller.
 
-`GET | POST https://api.piloterr.com/v2/donedeal/ad` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/donedeal/ad` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -194,7 +194,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List DoneDeal classifieds for a keyword or a search URL, with price, location, and the date the page publishes.
 
-`GET | POST https://api.piloterr.com/v2/donedeal/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/donedeal/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -371,7 +371,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/donedeal/ad` **1**, `/v2/donedeal/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/donedeal/ad` **100**, `/v2/donedeal/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the DoneDeal API return?
 
